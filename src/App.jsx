@@ -1,5 +1,8 @@
 import { motion } from 'framer-motion';
 import './index.css';
+import ServiceAreaMap from './components/ServiceAreaMap';
+import UrgentServiceForm from './components/UrgentServiceForm';
+import BookingSlotPicker from './components/BookingSlotPicker';
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -143,6 +146,15 @@ export default function App() {
           ))}
         </div>
       </section>
+
+      {/* ── Service Area Map ── */}
+      <ServiceAreaMap />
+
+      {/* ── Urgent Service Form ── */}
+      <UrgentServiceForm />
+
+      {/* ── Booking Slot Picker ── */}
+      <BookingSlotPicker />
 
       {/* ── CTA ── */}
       <section className="cta-section" id="contact">
